@@ -1,0 +1,10 @@
+streamlit
+pymupdf
+sentence-transformers
+faiss-cpu
+transformers
+pillow
+tqdm
+groq
+torch
+torchvision
